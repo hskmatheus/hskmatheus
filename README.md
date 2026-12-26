@@ -1,33 +1,49 @@
-<img src ="https://github.com/user-attachments/assets/152529cc-7c2f-4256-812e-41b06f9e1da3" width="250"/>
+<div align="center">
 
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=Matheus%20Hosken&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=Analytics%20Engineering&descSize=18&descAlignY=58" width="100%" alt="Matheus Hosken, Analytics Engineering" />
 
-Hi there! I'm <b>Matheus Oliveira Hosken</b>, a passionate Data Scientist and technology enthusiast. Always eager to learn and explore new innovations in the world of data, I love transforming raw information into meaningful insights.
+### 👋 Boas-vindas · Welcome
 
-Currently living in São Paulo, Brazil <img src ="https://github.com/user-attachments/assets/c9187c16-6858-44d3-8c81-68bcf5a11310" width="15"/>
-, I grew up in Rio de Janeiro, which shaped my perspective and curiosity.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/matheus-oliveira-hsk/)
 
-<b>My Skillset</b>
+</div>
 
-<img src= "https://github.com/user-attachments/assets/a1f12e23-1799-45f3-882b-4938c3a770fe" width="50"/>  <img src= "https://github.com/user-attachments/assets/6fafa1b4-e189-4d62-8159-c0dc7caafdd6" width="50"/> <img src= "https://github.com/user-attachments/assets/68500ba9-193c-4c2a-8c2b-459f6ed3a4f4" width="50"/>
+Construo a ponte entre os dados brutos e as decisões: modelo, padronizo e entrego informação em que dá para confiar.<br>
+Formado em Ciência da Computação · São Paulo, Brasil
 
+### 🚀 Competências
 
+- **Modelagem e transformação de dados**
+- **Integração e pipelines ETL**
+- **Métricas e KPIs**
+- **Qualidade e confiabilidade de dados**
+- **Disponibilização de dados** via dashboards e APIs
+- **Automação de processos**
 
+<details>
+<summary><b>🇺🇸 English version</b></summary>
 
+<br>
 
+I bridge raw data and decisions: I model, standardize and deliver information people can trust.<br>
+BSc in Computer Science · São Paulo, Brazil
 
+### 🚀 Skills
 
-<!--
-**hskmatheus/hskmatheus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Data modeling and transformation**
+- **Data integration and ETL pipelines**
+- **Metrics and KPIs**
+- **Data quality and reliability**
+- **Data serving** through dashboards and APIs
+- **Process automation**
 
-Here are some ideas to get you started:
+</details>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack
+
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
